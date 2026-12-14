@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "aidaxuesheng",
+    "domain": "aidaxuesheng.com",
+    "bindingSha256": "7175dbc7a03f2b35a5dc03214275f8cf1c0bfec57417502ab75c683214cec0c2",
+    "bindingPath": "etc/oem/aidaxuesheng/oem.json"
+  },
+  "files": [
+    {
+      "file": "aidaxuesheng.com.sdkwork-audio-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "9c3d46d1de34b1e69e1ebd9d2791f90aaf5c189caeefa1eda52fd8549c53ad53",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-audio-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "34ed1ea38d58cfc0c291306aeddb4b7e6b2ed30efff376950d01e9de3f97bd73",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-audio-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "0edaebdc5d5d031012fde07bf891e59b997817fe7758f3671ff0d1d873ba5de4",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-audio-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "31de39d9f2e278794da17784e4e617bd0bd884d5168dac2750a47eae05b3fbc4",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-audio-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "b2348dedf02cbba06826d1dd9d928a5f43a97b6d614b802ea1b5ee39fda5b90b",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-audio-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "492237b92d91013b367bdd17b799d13e1cf4c4f4e2e78eb4a2b407a2ab57931c",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-audio-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "3cf8583c934b1c6bf8dbc1eb00e5c8aec3154e84e4606e4baac46e52146d10d1",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-audio-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "3196fbb0d0ce30e9203150148e1b2485f0348aa8e6493bec1b59c61010eff256",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-audio-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "954f842cc693b5dc7867486a232fb1ca8e43a2a68a680aeee4c0ecd081c3b8ee",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-audio-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "663d895af8c7cf4133b4c9630c5119071a52f4f103f3e93e18cf684331b76618",
+      "surfaceId": "sdkwork-audio-pc"
+    }
+  ]
+}

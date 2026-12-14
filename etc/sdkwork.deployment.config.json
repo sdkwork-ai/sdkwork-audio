@@ -31,6 +31,9 @@
     },
     "cloud.demo": {
       "config": "topology/cloud.demo.env"
+    },
+    "standalone.demo": {
+      "config": "topology/standalone.demo.env"
     }
   },
   "environments": {

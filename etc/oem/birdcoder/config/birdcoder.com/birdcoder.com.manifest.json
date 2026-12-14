@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "birdcoder",
+    "domain": "birdcoder.com",
+    "bindingSha256": "d9f22c5be4cddd80632464f3899af3d5b28ca643e74eb478b3d66b03cccf1b6b",
+    "bindingPath": "etc/oem/birdcoder/oem.json"
+  },
+  "files": [
+    {
+      "file": "birdcoder.com.sdkwork-audio-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "11b77d43dec029f5e14fe1fba6a8952a485a9d65fdef3f42fc8935c49c11e3fe",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-audio-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "d4fabc4b175ae021256da1b8b5c2483f1e6f2e122dd5eed7b87ea5327cddb0a6",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-audio-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "f6be490e17ad6d2f413574e848d926a9cc08b7ec9d63b1708c74d19f6eca76e6",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-audio-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "862ad59a8a5162ae6b5a66899abfae0834b5f9b6e089bb6a3a6511f569447bf2",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-audio-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "bedeb24c4ee45b29168da08e9c42f6cd78270676f18b3e34194332c402cb371d",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-audio-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "4ad906dd601693cbc4628b834ad9f48efaaf75af57017aaccfff8033e04bf748",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-audio-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "dd0b13c81a799f7e0bf43d937524190915770d651110e394d41f8e21ff5d2d1f",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-audio-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "16e8ea7fc780e28a3a88a83dc01c1bcfb0dba4d2737f7fed185cd22fb3b3f357",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-audio-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "1e63f4d04229af2555657cfa0fce17e105e7041d8d4171066cd5b6e697ef0f70",
+      "surfaceId": "sdkwork-audio-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-audio-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "edadc7aac61a767d89c3086db51cf5aefae7bd9a0313184aabadb9136aede046",
+      "surfaceId": "sdkwork-audio-pc"
+    }
+  ]
+}
