@@ -444,3 +444,10 @@ ALTER TABLE audio_workspace ALTER COLUMN organization_id SET DEFAULT 0;
 ALTER TABLE audio_workspace ALTER COLUMN organization_id SET NOT NULL;
 
 COMMIT;
+
+-- Reference/FK and tenant-scope supporting indexes (DATABASE_SPEC.md section 10.1,
+-- DB180; baseline parity with 0002_audio_reference_indexes).
+CREATE INDEX IF NOT EXISTS idx_audio_artifact_drive_sync_tenant_scope
+    ON audio_artifact_drive_sync (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_audio_request_log_tenant_scope
+    ON audio_request_log (tenant_id, id);
