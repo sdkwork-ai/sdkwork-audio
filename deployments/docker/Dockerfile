@@ -23,6 +23,9 @@ RUN cargo build --release --bin sdkwork-audio-api-server
 FROM debian:bookworm-slim
 
 WORKDIR /app
+COPY database /app/database
+COPY etc/oem /app/etc/oem
+ENV SDKWORK_AUDIO_APP_ROOT=/app
 
 # Install runtime dependencies
 RUN apt-get update && apt-get install -y \

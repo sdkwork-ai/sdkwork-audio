@@ -4,7 +4,7 @@
   "oem": {
     "key": "aidaxuesheng",
     "domain": "aidaxuesheng.com",
-    "bindingSha256": "7175dbc7a03f2b35a5dc03214275f8cf1c0bfec57417502ab75c683214cec0c2",
+    "bindingSha256": "012431506ce6442555c131f067f147431d6f18af6dba74ec0803e453af19d7c4",
     "bindingPath": "etc/oem/aidaxuesheng/oem.json"
   },
   "files": [
@@ -13,7 +13,7 @@
       "format": "vite",
       "profileId": "cloud.demo",
       "runtimeTarget": "browser",
-      "sha256": "9c3d46d1de34b1e69e1ebd9d2791f90aaf5c189caeefa1eda52fd8549c53ad53",
+      "sha256": "2487c542d01a7abf4ac94c0527f36637bedfc68965b089e3d04462b8aae84fba",
       "surfaceId": "sdkwork-audio-pc"
     },
     {
@@ -21,7 +21,7 @@
       "format": "vite",
       "profileId": "cloud.development",
       "runtimeTarget": "browser",
-      "sha256": "34ed1ea38d58cfc0c291306aeddb4b7e6b2ed30efff376950d01e9de3f97bd73",
+      "sha256": "dd1b075157c781530db47a67d68b1e5db400395e86c3c08691ce6387e05153c0",
       "surfaceId": "sdkwork-audio-pc"
     },
     {
@@ -29,7 +29,7 @@
       "format": "vite",
       "profileId": "cloud.production",
       "runtimeTarget": "browser",
-      "sha256": "0edaebdc5d5d031012fde07bf891e59b997817fe7758f3671ff0d1d873ba5de4",
+      "sha256": "9b57cf68f006c773e83eaa8d665eb5824baad373afc2baa825cc36f9208060bc",
       "surfaceId": "sdkwork-audio-pc"
     },
     {
@@ -37,7 +37,7 @@
       "format": "vite",
       "profileId": "cloud.staging",
       "runtimeTarget": "browser",
-      "sha256": "31de39d9f2e278794da17784e4e617bd0bd884d5168dac2750a47eae05b3fbc4",
+      "sha256": "57a2a82f200abd109297bf8d1470a66756d07df3e55f05036cf666ba133be622",
       "surfaceId": "sdkwork-audio-pc"
     },
     {
@@ -45,7 +45,7 @@
       "format": "vite",
       "profileId": "cloud.test",
       "runtimeTarget": "browser",
-      "sha256": "b2348dedf02cbba06826d1dd9d928a5f43a97b6d614b802ea1b5ee39fda5b90b",
+      "sha256": "cb71d74f9996eebf6730c720823709598b41e473b745c6ba7b818e3f8b60b91b",
       "surfaceId": "sdkwork-audio-pc"
     },
     {
@@ -53,7 +53,7 @@
       "format": "vite",
       "profileId": "standalone.demo",
       "runtimeTarget": "browser",
-      "sha256": "492237b92d91013b367bdd17b799d13e1cf4c4f4e2e78eb4a2b407a2ab57931c",
+      "sha256": "4d9cbcdbce09d9f5208d071e920a1618e2121badb2ee5786e5af37374b4d21dd",
       "surfaceId": "sdkwork-audio-pc"
     },
     {
@@ -61,7 +61,7 @@
       "format": "vite",
       "profileId": "standalone.development",
       "runtimeTarget": "browser",
-      "sha256": "3cf8583c934b1c6bf8dbc1eb00e5c8aec3154e84e4606e4baac46e52146d10d1",
+      "sha256": "bdbe3584bc61773b73ee46df84cf09fd75cbbbfcba027e5c47fa585cd7607d8f",
       "surfaceId": "sdkwork-audio-pc"
     },
     {
@@ -69,7 +69,7 @@
       "format": "vite",
       "profileId": "standalone.production",
       "runtimeTarget": "browser",
-      "sha256": "3196fbb0d0ce30e9203150148e1b2485f0348aa8e6493bec1b59c61010eff256",
+      "sha256": "2c77c801fa7fb68777e6b89e3a130ff5ca0f9587256bbc372ecd5baf1357abe0",
       "surfaceId": "sdkwork-audio-pc"
     },
     {
@@ -77,7 +77,7 @@
       "format": "vite",
       "profileId": "standalone.staging",
       "runtimeTarget": "browser",
-      "sha256": "954f842cc693b5dc7867486a232fb1ca8e43a2a68a680aeee4c0ecd081c3b8ee",
+      "sha256": "afad47b3ee3b605824dea7ec5c15440baa1de985a3caf61dd926038c2f2c79d7",
       "surfaceId": "sdkwork-audio-pc"
     },
     {
@@ -85,7 +85,7 @@
       "format": "vite",
       "profileId": "standalone.test",
       "runtimeTarget": "browser",
-      "sha256": "663d895af8c7cf4133b4c9630c5119071a52f4f103f3e93e18cf684331b76618",
+      "sha256": "96a0cc3fc3644cb1241487f6edb432283edfa8fd652da2f5d45f47ef07b948b5",
       "surfaceId": "sdkwork-audio-pc"
     }
   ]
