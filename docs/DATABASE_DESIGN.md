@@ -2,7 +2,9 @@
 
 ## 1. Overview
 
-This document defines the database schema for the SDKWork Audio Application. It follows the `DATABASE_SPEC.md` standards and implements a professional audio domain model.
+This document defines the database schema for the SDKWork Audio Application.
+
+> Current provisioned contract: `database/contract/schema.yaml` (14 tables). Sections naming tables not present in that contract are planned extensions, not active lifecycle objects. It follows the `DATABASE_SPEC.md` standards and implements a professional audio domain model.
 
 ## 2. Design Principles
 

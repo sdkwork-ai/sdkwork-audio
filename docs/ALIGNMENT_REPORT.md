@@ -143,7 +143,7 @@ apis/
 | `audio_provider_route_capability` | ✅ Created | Provider capabilities |
 | `audio_generation_task` | ✅ Created | Core task management |
 | `audio_task_event` | ✅ Created | Event sourcing |
-| `audio_audio_artifact` | ✅ Created | Generated artifacts |
+| `audio_artifact` | ✅ Created | Generated artifacts |
 | `audio_artifact_drive_sync` | ✅ Created | Drive synchronization |
 | `audio_provider_webhook_event` | ✅ Created | Webhook handling |
 | `audio_webhook_delivery` | ✅ Created | Webhook delivery tracking |

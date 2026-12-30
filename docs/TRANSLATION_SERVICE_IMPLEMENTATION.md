@@ -177,7 +177,7 @@ Translated text without timestamps
 ### Tables Used
 
 1. **audio_generation_task** - Stores task information
-2. **audio_audio_artifact** - Stores artifact information
+2. **audio_artifact** - Stores artifact information
 
 ### Key Fields
 

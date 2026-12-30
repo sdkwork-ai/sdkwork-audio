@@ -24,7 +24,7 @@ The SDKWork Audio Application has been successfully implemented with all core se
 | Table | Purpose | Records |
 |-------|---------|---------|
 | audio_generation_task | Task management | Multi-tenant, audit fields |
-| audio_audio_artifact | Artifact storage | Drive integration |
+| audio_artifact | Artifact storage | Drive integration |
 | audio_voice | Voice profiles | Custom voices |
 | audio_task_event | Event sourcing | Audit trail |
 | audio_provider_route | Provider config | Multi-provider |
@@ -211,7 +211,7 @@ The SDKWork Audio Application has been successfully implemented with all core se
    - Status tracking
    - Idempotency support
 
-2. **audio_audio_artifact** - Artifact storage
+2. **audio_artifact** - Artifact storage
    - Drive integration
    - Multiple artifact types
    - Media resource tracking

@@ -27,7 +27,7 @@
       "lifecycle_status": "active"
     },
     {
-      "table_name": "audio_audio_artifact",
+      "table_name": "audio_artifact",
       "owner": "media-platform",
       "compliance_level": "L2",
       "lifecycle_status": "active"

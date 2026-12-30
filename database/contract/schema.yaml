@@ -3,7 +3,7 @@ kind: sdkwork.database.schema
 database_role: authoritative-server
 module_id: audio
 contract_version: 1.0.0
-owner_team: media-platform
+owner_team: audio-platform
 compliance_level: L2
 engines:
   - postgres
@@ -21,7 +21,7 @@ tables:
   - name: audio_task_event
     lifecycle_status: active
     owner: media-platform
-  - name: audio_audio_artifact
+  - name: audio_artifact
     lifecycle_status: active
     owner: media-platform
   - name: audio_artifact_drive_sync

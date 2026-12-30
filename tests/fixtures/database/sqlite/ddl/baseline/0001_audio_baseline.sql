@@ -114,7 +114,7 @@ CREATE TABLE IF NOT EXISTS audio_task_event (
 );
 
 -- Audio Artifact Table
-CREATE TABLE IF NOT EXISTS audio_audio_artifact (
+CREATE TABLE IF NOT EXISTS audio_artifact (
   id BIGINT PRIMARY KEY,
   artifact_no VARCHAR(64) NOT NULL,
   task_id BIGINT,
@@ -139,7 +139,7 @@ CREATE TABLE IF NOT EXISTS audio_audio_artifact (
   updated_at TIMESTAMP NOT NULL,
   deleted BOOLEAN NOT NULL DEFAULT FALSE,
   version BIGINT NOT NULL DEFAULT 0,
-  CONSTRAINT uk_audio_audio_artifact_no UNIQUE (artifact_no)
+  CONSTRAINT uk_audio_artifact_no UNIQUE (artifact_no)
 );
 
 -- Artifact Drive Sync Table
@@ -373,8 +373,8 @@ CREATE INDEX idx_audio_generation_task_created ON audio_generation_task(tenant_i
 CREATE INDEX idx_audio_task_event_task ON audio_task_event(task_id, created_at DESC);
 CREATE INDEX idx_audio_task_event_type ON audio_task_event(event_type);
 
-CREATE INDEX idx_audio_audio_artifact_task ON audio_audio_artifact(task_id, artifact_index);
-CREATE INDEX idx_audio_audio_artifact_tenant ON audio_audio_artifact(tenant_id);
+CREATE INDEX idx_audio_artifact_task ON audio_artifact(task_id, artifact_index);
+CREATE INDEX idx_audio_artifact_tenant ON audio_artifact(tenant_id);
 
 CREATE INDEX idx_audio_artifact_drive_sync_artifact ON audio_artifact_drive_sync(artifact_id);
 CREATE INDEX idx_audio_artifact_drive_sync_status ON audio_artifact_drive_sync(sync_status);

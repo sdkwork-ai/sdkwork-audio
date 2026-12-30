@@ -166,7 +166,7 @@ This document describes the implementation of the speech synthesis service, whic
 ### Tables Used
 
 1. **audio_generation_task** - Stores task information
-2. **audio_audio_artifact** - Stores artifact information
+2. **audio_artifact** - Stores artifact information
 3. **audio_voice** - Stores voice information
 4. **audio_task_event** - Stores task events
 

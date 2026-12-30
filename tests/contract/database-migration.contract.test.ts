@@ -56,8 +56,8 @@ describe('Database Migration Contracts', () => {
       expect(migrationContent).toContain('event_type VARCHAR(64) NOT NULL');
     });
 
-    it('should create audio_audio_artifact table', () => {
-      expect(migrationContent).toContain('CREATE TABLE IF NOT EXISTS audio_audio_artifact');
+    it('should create audio_artifact table', () => {
+      expect(migrationContent).toContain('CREATE TABLE IF NOT EXISTS audio_artifact');
       expect(migrationContent).toContain('artifact_no VARCHAR(64) NOT NULL');
       expect(migrationContent).toContain('kind VARCHAR(32) NOT NULL');
     });

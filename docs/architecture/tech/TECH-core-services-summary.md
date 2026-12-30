@@ -184,7 +184,7 @@ This document summarizes the implementation of all core audio services in the SD
 ### Tables Used
 
 1. **audio_generation_task** - Task management
-2. **audio_audio_artifact** - Artifact storage
+2. **audio_artifact** - Artifact storage
 3. **audio_voice** - Voice profiles
 4. **audio_task_event** - Event sourcing
 5. **audio_provider_route** - Provider configuration
