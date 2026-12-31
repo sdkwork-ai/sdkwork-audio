@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:1998e5e8b21a2c9e49b9ebe5cf024b252bafacf4694661251301eaeffad53a8e",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-audio-app-sdk",
+  "sdkName": "sdkwork-audio-app-sdk",
+  "title": "SDKWork Audio App API SDK",
+  "sdkOwner": "sdkwork-audio",
+  "apiAuthority": "sdkwork-audio-app-api",
+  "apiPrefix": "/app/v3/api",
+  "surface": "app-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": null,
+  "packageName": "@sdkwork/audio-app-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/audio-app-sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-typescript",
+      "generatedOutput": "sdkwork-audio-app-sdk-typescript/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "npm install @sdkwork/audio-app-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-audio-app-sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-python",
+      "generatedOutput": "sdkwork-audio-app-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-audio-app-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-audio-app-sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-go",
+      "generatedOutput": "sdkwork-audio-app-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-audio-app-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-audio-app-sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-java",
+      "generatedOutput": "sdkwork-audio-app-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-audio-app-sdk:LATEST",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "kotlin",
+      "packageName": "com.sdkwork:sdkwork-audio-app-sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-kotlin",
+      "generatedOutput": "sdkwork-audio-app-sdk-kotlin/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "implementation(\"com.sdkwork:sdkwork-audio-app-sdk:LATEST\")",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-audio-app-sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-rust",
+      "generatedOutput": "sdkwork-audio-app-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-audio-app-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "csharp",
+      "packageName": "SDKWork.Audio.AppSdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-csharp",
+      "generatedOutput": "sdkwork-audio-app-sdk-csharp/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "dotnet add package SDKWork.Audio.AppSdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "swift",
+      "packageName": "sdkwork-audio-app-sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-swift",
+      "generatedOutput": "sdkwork-audio-app-sdk-swift/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "# Add package dependency: sdkwork-audio-app-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "dart",
+      "packageName": "sdkwork_audio_app_sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-dart",
+      "generatedOutput": "sdkwork-audio-app-sdk-dart/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "dart pub add sdkwork_audio_app_sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "flutter",
+      "packageName": "sdkwork_audio_app_sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-flutter",
+      "generatedOutput": "sdkwork-audio-app-sdk-flutter/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "flutter pub add sdkwork_audio_app_sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "php",
+      "packageName": "sdkwork/audio-app-sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-php",
+      "generatedOutput": "sdkwork-audio-app-sdk-php/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "composer require sdkwork/audio-app-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "ruby",
+      "packageName": "sdkwork-audio-app-sdk",
+      "transportPackageName": "sdkwork-audio-app-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-app-sdk-ruby",
+      "generatedOutput": "sdkwork-audio-app-sdk-ruby/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "gem install sdkwork-audio-app-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "exports",
+      "tag": "exports",
+      "operations": [
+        {
+          "operationId": "create",
+          "callPath": "exports.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/exports",
+          "auth": "dual-token",
+          "summary": "Create export"
+        }
+      ]
+    },
+    {
+      "name": "realtime.sessions",
+      "tag": "realtime",
+      "operations": [
+        {
+          "operationId": "sessions.create",
+          "callPath": "realtime.sessions.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/realtime/sessions",
+          "auth": "dual-token",
+          "summary": "Create real-time session"
+        }
+      ]
+    },
+    {
+      "name": "soundEffects",
+      "tag": "soundEffects",
+      "operations": [
+        {
+          "operationId": "create",
+          "callPath": "soundEffects.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/sound-effects",
+          "auth": "dual-token",
+          "summary": "Generate sound effect"
+        }
+      ]
+    },
+    {
+      "name": "speech",
+      "tag": "speech",
+      "operations": [
+        {
+          "operationId": "create",
+          "callPath": "speech.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/speech",
+          "auth": "dual-token",
+          "summary": "Create speech synthesis task"
+        }
+      ]
+    },
+    {
+      "name": "speech.voices",
+      "tag": "speech",
+      "operations": [
+        {
+          "operationId": "voices.list",
+          "callPath": "speech.voices.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/speech/voices",
+          "auth": "dual-token",
+          "summary": "List speech voices"
+        }
+      ]
+    },
+    {
+      "name": "tasks",
+      "tag": "tasks",
+      "operations": [
+        {
+          "operationId": "list",
+          "callPath": "tasks.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/tasks",
+          "auth": "dual-token",
+          "summary": "List tasks"
+        },
+        {
+          "operationId": "retrieve",
+          "callPath": "tasks.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/tasks/{taskId}",
+          "auth": "dual-token",
+          "summary": "Get task details"
+        },
+        {
+          "operationId": "cancel",
+          "callPath": "tasks.cancel",
+          "action": "cancel",
+          "httpMethod": "POST",
+          "path": "/tasks/{taskId}/cancel",
+          "auth": "dual-token",
+          "summary": "Cancel task"
+        }
+      ]
+    },
+    {
+      "name": "transcriptions",
+      "tag": "transcriptions",
+      "operations": [
+        {
+          "operationId": "create",
+          "callPath": "transcriptions.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/transcriptions",
+          "auth": "dual-token",
+          "summary": "Create transcription task"
+        }
+      ]
+    },
+    {
+      "name": "transcriptions.segments",
+      "tag": "transcriptions",
+      "operations": [
+        {
+          "operationId": "segments.list",
+          "callPath": "transcriptions.segments.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/transcriptions/{taskId}/segments",
+          "auth": "dual-token",
+          "summary": "List transcription segments"
+        }
+      ]
+    },
+    {
+      "name": "translations",
+      "tag": "translations",
+      "operations": [
+        {
+          "operationId": "create",
+          "callPath": "translations.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/translations",
+          "auth": "dual-token",
+          "summary": "Create translation task"
+        }
+      ]
+    },
+    {
+      "name": "voices",
+      "tag": "voices",
+      "operations": [
+        {
+          "operationId": "list",
+          "callPath": "voices.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/voices",
+          "auth": "dual-token",
+          "summary": "List voices"
+        },
+        {
+          "operationId": "create",
+          "callPath": "voices.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/voices",
+          "auth": "dual-token",
+          "summary": "Create voice"
+        }
+      ]
+    },
+    {
+      "name": "workspaces",
+      "tag": "workspaces",
+      "operations": [
+        {
+          "operationId": "list",
+          "callPath": "workspaces.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/workspaces",
+          "auth": "dual-token",
+          "summary": "List workspaces"
+        },
+        {
+          "operationId": "create",
+          "callPath": "workspaces.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/workspaces",
+          "auth": "dual-token",
+          "summary": "Create workspace"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "cloudrouter-open-sdk",
+      "role": "ai-audio-generation-provider-capability",
+      "required": true,
+      "apiAuthority": null,
+      "apiPrefix": null,
+      "packageByLanguage": {
+        "typescript": "@sdkwork/cloudrouter-open-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-drive-sdk",
+      "role": "audio-storage-capability",
+      "required": true,
+      "apiAuthority": null,
+      "apiPrefix": null,
+      "packageByLanguage": {
+        "typescript": "@sdkwork/drive-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-iam-sdk",
+      "role": "authentication-capability",
+      "required": true,
+      "apiAuthority": null,
+      "apiPrefix": null,
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/audio-app-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": []
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node .\\bin\\publish-core.mjs --language typescript --project-dir . --action check",
+      "node .\\bin\\publish-core.mjs --language typescript --project-dir . --action build"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

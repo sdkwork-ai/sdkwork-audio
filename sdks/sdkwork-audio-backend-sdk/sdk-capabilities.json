@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:c5c3e587dc6c4328e9556f56177a2d04dc06ebb71df67b038714360a62fa939a",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-audio-backend-sdk",
+  "sdkName": "sdkwork-audio-backend-sdk",
+  "title": "SDKWork Audio Backend API SDK",
+  "sdkOwner": "sdkwork-audio",
+  "apiAuthority": "sdkwork-audio-backend-api",
+  "apiPrefix": "/backend/v3/api",
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "api-key",
+    "dual-token"
+  ],
+  "primaryClient": null,
+  "packageName": "@sdkwork/audio-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/audio-backend-sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-audio-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "npm install @sdkwork/audio-backend-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-audio-backend-sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-python",
+      "generatedOutput": "sdkwork-audio-backend-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-audio-backend-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-audio-backend-sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-go",
+      "generatedOutput": "sdkwork-audio-backend-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-audio-backend-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-audio-backend-sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-java",
+      "generatedOutput": "sdkwork-audio-backend-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-audio-backend-sdk:LATEST",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "kotlin",
+      "packageName": "com.sdkwork:sdkwork-audio-backend-sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-kotlin",
+      "generatedOutput": "sdkwork-audio-backend-sdk-kotlin/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "implementation(\"com.sdkwork:sdkwork-audio-backend-sdk:LATEST\")",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-audio-backend-sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-rust",
+      "generatedOutput": "sdkwork-audio-backend-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-audio-backend-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "csharp",
+      "packageName": "SDKWork.Audio.BackendSdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-csharp",
+      "generatedOutput": "sdkwork-audio-backend-sdk-csharp/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "dotnet add package SDKWork.Audio.BackendSdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "swift",
+      "packageName": "sdkwork-audio-backend-sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-swift",
+      "generatedOutput": "sdkwork-audio-backend-sdk-swift/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "# Add package dependency: sdkwork-audio-backend-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "dart",
+      "packageName": "sdkwork_audio_backend_sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-dart",
+      "generatedOutput": "sdkwork-audio-backend-sdk-dart/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "dart pub add sdkwork_audio_backend_sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "flutter",
+      "packageName": "sdkwork_audio_backend_sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-flutter",
+      "generatedOutput": "sdkwork-audio-backend-sdk-flutter/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "flutter pub add sdkwork_audio_backend_sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "php",
+      "packageName": "sdkwork/audio-backend-sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-php",
+      "generatedOutput": "sdkwork-audio-backend-sdk-php/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "composer require sdkwork/audio-backend-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    },
+    {
+      "language": "ruby",
+      "packageName": "sdkwork-audio-backend-sdk",
+      "transportPackageName": "sdkwork-audio-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-audio-backend-sdk-ruby",
+      "generatedOutput": "sdkwork-audio-backend-sdk-ruby/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "gem install sdkwork-audio-backend-sdk",
+      "status": "declared",
+      "version": "1.0.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "analytics",
+      "tag": "analytics",
+      "operations": [
+        {
+          "operationId": "retrieve",
+          "callPath": "analytics.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/analytics/usage",
+          "auth": "dual-token",
+          "summary": "Get usage analytics"
+        }
+      ]
+    },
+    {
+      "name": "providerRoutes",
+      "tag": "providerRoutes",
+      "operations": [
+        {
+          "operationId": "list",
+          "callPath": "providerRoutes.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/provider-routes",
+          "auth": "dual-token",
+          "summary": "List provider routes"
+        },
+        {
+          "operationId": "create",
+          "callPath": "providerRoutes.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/provider-routes",
+          "auth": "dual-token",
+          "summary": "Create provider route"
+        },
+        {
+          "operationId": "retrieve",
+          "callPath": "providerRoutes.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/provider-routes/{providerRouteId}",
+          "auth": "dual-token",
+          "summary": "Get provider route"
+        },
+        {
+          "operationId": "update",
+          "callPath": "providerRoutes.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/provider-routes/{providerRouteId}",
+          "auth": "dual-token",
+          "summary": "Update provider route"
+        }
+      ]
+    },
+    {
+      "name": "tasks",
+      "tag": "tasks",
+      "operations": [
+        {
+          "operationId": "list",
+          "callPath": "tasks.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/tasks",
+          "auth": "dual-token",
+          "summary": "List tasks"
+        },
+        {
+          "operationId": "retrieve",
+          "callPath": "tasks.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/tasks/{taskId}",
+          "auth": "dual-token",
+          "summary": "Get task details"
+        },
+        {
+          "operationId": "retry",
+          "callPath": "tasks.retry",
+          "action": "retry",
+          "httpMethod": "POST",
+          "path": "/tasks/{taskId}/retry",
+          "auth": "dual-token",
+          "summary": "Retry task"
+        },
+        {
+          "operationId": "reconcile",
+          "callPath": "tasks.reconcile",
+          "action": "reconcile",
+          "httpMethod": "POST",
+          "path": "/tasks/{taskId}/reconcile",
+          "auth": "dual-token",
+          "summary": "Reconcile task"
+        }
+      ]
+    },
+    {
+      "name": "webhooks.providerWebhooks",
+      "tag": "webhooks",
+      "operations": [
+        {
+          "operationId": "providerWebhooks.create",
+          "callPath": "webhooks.providerWebhooks.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/provider-webhooks/{providerCode}",
+          "auth": "api-key",
+          "summary": "Accept webhook"
+        }
+      ]
+    },
+    {
+      "name": "webhooks.webhookEvents",
+      "tag": "webhooks",
+      "operations": [
+        {
+          "operationId": "webhookEvents.list",
+          "callPath": "webhooks.webhookEvents.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/webhook-events",
+          "auth": "dual-token",
+          "summary": "List webhook events"
+        },
+        {
+          "operationId": "webhookEvents.replay",
+          "callPath": "webhooks.webhookEvents.replay",
+          "action": "replay",
+          "httpMethod": "POST",
+          "path": "/webhook-events/{eventId}/replay",
+          "auth": "dual-token",
+          "summary": "Replay webhook event"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-iam-sdk",
+      "role": "authentication-capability",
+      "required": true,
+      "apiAuthority": null,
+      "apiPrefix": null,
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/audio-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": []
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node .\\bin\\publish-core.mjs --language typescript --project-dir . --action check",
+      "node .\\bin\\publish-core.mjs --language typescript --project-dir . --action build"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
