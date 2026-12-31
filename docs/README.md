@@ -1,5 +1,7 @@
 # SDKWork Audio Application - Design Documentation
 
+> Status note: The active PostgreSQL database contract provisions 14 tables in `database/contract/schema.yaml`. The 50+ table model described in this design report is a planned target; tables not present in the contract are not active lifecycle objects.
+
 This directory contains the comprehensive design documentation for the SDKWork Audio Application, a professional-grade audio platform built with Rust backend following SDKWork standards.
 
 ## Documentation Overview

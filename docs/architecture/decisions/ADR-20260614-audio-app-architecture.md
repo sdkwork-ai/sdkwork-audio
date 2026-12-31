@@ -1,5 +1,7 @@
 # ADR-20260614-audio-app-architecture
 
+> Status note: The active PostgreSQL database contract provisions 14 tables in `database/contract/schema.yaml`. The 50+ table model described in this design report is a planned target; tables not present in the contract are not active lifecycle objects.
+
 Status: accepted
 Owner: sdkwork-audio
 Date: 2026-06-14

@@ -1,5 +1,7 @@
 # SDKWork Audio Application - Professional Design Report
 
+> Status note: The active PostgreSQL database contract provisions 14 tables in `database/contract/schema.yaml`. The 50+ table model described in this design report is a planned target; tables not present in the contract are not active lifecycle objects.
+
 ## Executive Summary
 
 This report presents a comprehensive design for the SDKWork Audio Application, a professional-grade audio platform built with Rust backend, following SDKWork standards. The application implements industry-standard audio features comparable to professional audio platforms like Descript, Otter.ai, ElevenLabs, and Adobe Podcast.
